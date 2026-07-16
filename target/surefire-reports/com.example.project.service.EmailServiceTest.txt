@@ -1,0 +1,42 @@
+-------------------------------------------------------------------------------
+Test set: com.example.project.service.EmailServiceTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 2, Errors: 0, Skipped: 0, Time elapsed: 0.202 s <<< FAILURE! -- in com.example.project.service.EmailServiceTest
+com.example.project.service.EmailServiceTest.testSendHtmlEmail_ShouldSucceed -- Time elapsed: 0.098 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+Unexpected exception thrown: org.mockito.exceptions.base.MockitoException: 
+Cannot mock/spy class [Ljava.lang.String;
+Mockito cannot mock/spy because :
+ - VM does not support modification of given type
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertDoesNotThrow.createAssertionFailedError(AssertDoesNotThrow.java:90)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:56)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:39)
+	at org.junit.jupiter.api.Assertions.assertDoesNotThrow(Assertions.java:3295)
+	at com.example.project.service.EmailServiceTest.testSendHtmlEmail_ShouldSucceed(EmailServiceTest.java:40)
+Caused by: org.mockito.exceptions.base.MockitoException: 
+Cannot mock/spy class [Ljava.lang.String;
+Mockito cannot mock/spy because :
+ - VM does not support modification of given type
+	at com.example.project.service.EmailServiceTest.lambda$testSendHtmlEmail_ShouldSucceed$0(EmailServiceTest.java:40)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:52)
+	... 3 more
+
+com.example.project.service.EmailServiceTest.testSendHtmlEmail_ShouldHandleNullInputs -- Time elapsed: 0.095 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Unexpected exception thrown: java.lang.NullPointerException: Cannot invoke "jakarta.mail.internet.MimeMessage.setContent(jakarta.mail.Multipart)" because "mimeMessage" is null
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertDoesNotThrow.createAssertionFailedError(AssertDoesNotThrow.java:90)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:56)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:39)
+	at org.junit.jupiter.api.Assertions.assertDoesNotThrow(Assertions.java:3295)
+	at com.example.project.service.EmailServiceTest.testSendHtmlEmail_ShouldHandleNullInputs(EmailServiceTest.java:51)
+Caused by: java.lang.NullPointerException: Cannot invoke "jakarta.mail.internet.MimeMessage.setContent(jakarta.mail.Multipart)" because "mimeMessage" is null
+	at org.springframework.mail.javamail.MimeMessageHelper.createMimeMultiparts(MimeMessageHelper.java:347)
+	at org.springframework.mail.javamail.MimeMessageHelper.<init>(MimeMessageHelper.java:295)
+	at org.springframework.mail.javamail.MimeMessageHelper.<init>(MimeMessageHelper.java:252)
+	at org.springframework.mail.javamail.MimeMessageHelper.<init>(MimeMessageHelper.java:231)
+	at com.example.project.service.EmailService.sendHtmlEmail(EmailService.java:28)
+	at com.example.project.service.EmailServiceTest.lambda$testSendHtmlEmail_ShouldHandleNullInputs$2(EmailServiceTest.java:51)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:52)
+	... 3 more
+

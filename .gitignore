@@ -31,3 +31,10 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Allow committed migration reports
+!/reports/
+# Allow JaCoCo coverage reports
+!/reports/jacoco/
+# Allow JMeter performance reports
+!/reports/jmeter/

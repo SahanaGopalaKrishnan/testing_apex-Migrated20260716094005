@@ -5,6 +5,7 @@ import com.example.project.repository.AttendanceReportLogRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
+import java.util.Objects; // Added import for Objects class
 
 @Service
 public class AttendanceReportLogService {
@@ -23,4 +24,3 @@ public class AttendanceReportLogService {
         return repository.findAll();
     }
 }
-

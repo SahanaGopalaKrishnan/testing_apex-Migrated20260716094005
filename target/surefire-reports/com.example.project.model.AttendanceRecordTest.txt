@@ -1,0 +1,167 @@
+-------------------------------------------------------------------------------
+Test set: com.example.project.model.AttendanceRecordTest
+-------------------------------------------------------------------------------
+Tests run: 29, Failures: 14, Errors: 5, Skipped: 0, Time elapsed: 1.455 s <<< FAILURE! -- in com.example.project.model.AttendanceRecordTest
+com.example.project.model.AttendanceRecordTest.testGettersAndSetters -- Time elapsed: 1.098 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: <Mock for LocalDate, hashCode: 778498493> but was: <Mock for LocalDate, hashCode: 1813184924>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:158)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertEquals.failNotEqual(AssertEquals.java:201)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:184)
+	at org.junit.jupiter.api.AssertEquals.assertEquals(AssertEquals.java:179)
+	at org.junit.jupiter.api.Assertions.assertEquals(Assertions.java:1188)
+	at com.example.project.model.AttendanceRecordTest.testGettersAndSetters(AttendanceRecordTest.java:240)
+
+com.example.project.model.AttendanceRecordTest.testGetDate_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testGetDate_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:121)
+
+com.example.project.model.AttendanceRecordTest.testGetDuration_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.015 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testGetDuration_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:226)
+
+com.example.project.model.AttendanceRecordTest.testGetUserName_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testGetUserName_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:86)
+
+com.example.project.model.AttendanceRecordTest.testGetInTime_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testGetInTime_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:156)
+
+com.example.project.model.AttendanceRecordTest.testGetUserName_ShouldSucceed -- Time elapsed: 0.009 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:55)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:40)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:34)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:325)
+	at com.example.project.model.AttendanceRecordTest.testGetUserName_ShouldSucceed(AttendanceRecordTest.java:80)
+
+com.example.project.model.AttendanceRecordTest.testSetDate_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.009 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testSetDate_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:136)
+
+com.example.project.model.AttendanceRecordTest.testSetUserId_ShouldSucceed -- Time elapsed: 0.009 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at java.base/java.time.LocalDate.toString(LocalDate.java:2150)
+	at com.example.project.model.AttendanceRecordTest.testSetUserId_ShouldSucceed(AttendanceRecordTest.java:59)
+
+com.example.project.model.AttendanceRecordTest.testSetOutTime_ShouldSucceed -- Time elapsed: 0.013 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at java.base/java.time.LocalDate.toString(LocalDate.java:2150)
+	at com.example.project.model.AttendanceRecordTest.testSetOutTime_ShouldSucceed(AttendanceRecordTest.java:199)
+
+com.example.project.model.AttendanceRecordTest.testGetOutTime_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testGetOutTime_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:191)
+
+com.example.project.model.AttendanceRecordTest.testSetUserName_ShouldSucceed -- Time elapsed: 0.014 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at java.base/java.time.LocalDate.toString(LocalDate.java:2150)
+	at com.example.project.model.AttendanceRecordTest.testSetUserName_ShouldSucceed(AttendanceRecordTest.java:94)
+
+com.example.project.model.AttendanceRecordTest.testSetUserId_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testSetUserId_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:66)
+
+com.example.project.model.AttendanceRecordTest.testSetInTime_ShouldSucceed -- Time elapsed: 0.009 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at java.base/java.time.LocalDate.toString(LocalDate.java:2150)
+	at com.example.project.model.AttendanceRecordTest.testSetInTime_ShouldSucceed(AttendanceRecordTest.java:164)
+
+com.example.project.model.AttendanceRecordTest.testSetDate_ShouldSucceed -- Time elapsed: 0.017 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at java.base/java.time.LocalDate.toString(LocalDate.java:2150)
+	at com.example.project.model.AttendanceRecordTest.testSetDate_ShouldSucceed(AttendanceRecordTest.java:129)
+
+com.example.project.model.AttendanceRecordTest.testGetUserId_ShouldSucceed -- Time elapsed: 0.009 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:55)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:40)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:34)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:325)
+	at com.example.project.model.AttendanceRecordTest.testGetUserId_ShouldSucceed(AttendanceRecordTest.java:45)
+
+com.example.project.model.AttendanceRecordTest.testGetUserId_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testGetUserId_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:51)
+
+com.example.project.model.AttendanceRecordTest.testSetUserName_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.008 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testSetUserName_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:101)
+
+com.example.project.model.AttendanceRecordTest.testSetInTime_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.009 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testSetInTime_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:171)
+
+com.example.project.model.AttendanceRecordTest.testSetOutTime_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.009 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.model.AttendanceRecordTest.testSetOutTime_ShouldThrowException_WhenErrorOccurs(AttendanceRecordTest.java:206)
+

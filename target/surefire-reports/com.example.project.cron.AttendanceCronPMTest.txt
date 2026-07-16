@@ -1,0 +1,36 @@
+-------------------------------------------------------------------------------
+Test set: com.example.project.cron.AttendanceCronPMTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 2, Errors: 2, Skipped: 0, Time elapsed: 6.143 s <<< FAILURE! -- in com.example.project.cron.AttendanceCronPMTest
+com.example.project.cron.AttendanceCronPMTest.testSendWeeklyEmail_ShouldSucceed -- Time elapsed: 5.971 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at com.example.project.cron.AttendanceCronPMTest.testSendWeeklyEmail_ShouldSucceed(AttendanceCronPMTest.java:63)
+
+com.example.project.cron.AttendanceCronPMTest.testSendWeeklyEmail_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.024 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.cron.AttendanceCronPMTest.testSendWeeklyEmail_ShouldThrowException_WhenErrorOccurs(AttendanceCronPMTest.java:70)
+
+com.example.project.cron.AttendanceCronPMTest.testSendDailyEmail_ShouldSucceed -- Time elapsed: 0.015 s <<< ERROR!
+org.mockito.exceptions.base.MockitoException: 
+
+Mockito cannot verify toString()
+toString() is too often used behind of scenes  (i.e. during String concatenation, in IDE debugging views). Verifying it may give inconsistent or hard to understand results. Not to mention that verifying toString() most likely hints awkward design (hard to explain in a short exception message. Trust me...)
+However, it is possible to stub toString(). Stubbing toString() smells a bit funny but there are rare, legitimate use cases.
+	at com.example.project.cron.AttendanceCronPMTest.testSendDailyEmail_ShouldSucceed(AttendanceCronPMTest.java:48)
+
+com.example.project.cron.AttendanceCronPMTest.testSendDailyEmail_ShouldThrowException_WhenErrorOccurs -- Time elapsed: 0.011 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Expected java.lang.Exception to be thrown, but nothing was thrown.
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:74)
+	at org.junit.jupiter.api.AssertThrows.assertThrows(AssertThrows.java:35)
+	at org.junit.jupiter.api.Assertions.assertThrows(Assertions.java:3223)
+	at com.example.project.cron.AttendanceCronPMTest.testSendDailyEmail_ShouldThrowException_WhenErrorOccurs(AttendanceCronPMTest.java:55)
+

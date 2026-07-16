@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: com.example.project.service.AttendanceReportLogServiceTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.429 s <<< FAILURE! -- in com.example.project.service.AttendanceReportLogServiceTest
+com.example.project.service.AttendanceReportLogServiceTest.testSave_ShouldHandleNullInputs -- Time elapsed: 0.284 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Unexpected exception thrown: java.lang.NullPointerException: log cannot be null
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertDoesNotThrow.createAssertionFailedError(AssertDoesNotThrow.java:90)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:80)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:61)
+	at org.junit.jupiter.api.Assertions.assertDoesNotThrow(Assertions.java:3355)
+	at com.example.project.service.AttendanceReportLogServiceTest.testSave_ShouldHandleNullInputs(AttendanceReportLogServiceTest.java:56)
+Caused by: java.lang.NullPointerException: log cannot be null
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at com.example.project.service.AttendanceReportLogService.save(AttendanceReportLogService.java:19)
+	at com.example.project.service.AttendanceReportLogServiceTest.lambda$testSave_ShouldHandleNullInputs$1(AttendanceReportLogServiceTest.java:56)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:76)
+	... 3 more
+

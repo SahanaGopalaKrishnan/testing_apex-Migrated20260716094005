@@ -1,0 +1,62 @@
+-------------------------------------------------------------------------------
+Test set: com.example.project.model.AttendanceSoapDataTest
+-------------------------------------------------------------------------------
+Tests run: 17, Failures: 4, Errors: 2, Skipped: 0, Time elapsed: 0.188 s <<< FAILURE! -- in com.example.project.model.AttendanceSoapDataTest
+com.example.project.model.AttendanceSoapDataTest.testGetTimeOnly_ShouldSucceed -- Time elapsed: 0.006 s <<< ERROR!
+java.lang.NullPointerException: text
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:2007)
+	at java.base/java.time.LocalDateTime.parse(LocalDateTime.java:494)
+	at java.base/java.time.LocalDateTime.parse(LocalDateTime.java:479)
+	at com.example.project.model.AttendanceSoapData.getTimeOnly(AttendanceSoapData.java:36)
+	at com.example.project.model.AttendanceSoapDataTest.testGetTimeOnly_ShouldSucceed(AttendanceSoapDataTest.java:131)
+
+com.example.project.model.AttendanceSoapDataTest.testGetTimeAsDateTime_ShouldSucceed -- Time elapsed: 0.022 s <<< ERROR!
+java.lang.NullPointerException: text
+	at java.base/java.util.Objects.requireNonNull(Objects.java:259)
+	at java.base/java.time.format.DateTimeFormatter.parse(DateTimeFormatter.java:2007)
+	at java.base/java.time.LocalDateTime.parse(LocalDateTime.java:494)
+	at java.base/java.time.LocalDateTime.parse(LocalDateTime.java:479)
+	at com.example.project.model.AttendanceSoapData.getTimeAsDateTime(AttendanceSoapData.java:29)
+	at com.example.project.model.AttendanceSoapDataTest.testGetTimeAsDateTime_ShouldSucceed(AttendanceSoapDataTest.java:121)
+
+com.example.project.model.AttendanceSoapDataTest.testGetUserName_ShouldSucceed -- Time elapsed: 0.010 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:55)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:40)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:34)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:325)
+	at com.example.project.model.AttendanceSoapDataTest.testGetUserName_ShouldSucceed(AttendanceSoapDataTest.java:57)
+
+com.example.project.model.AttendanceSoapDataTest.testGetTimeStamp_ShouldSucceed -- Time elapsed: 0.029 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:55)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:40)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:34)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:325)
+	at com.example.project.model.AttendanceSoapDataTest.testGetTimeStamp_ShouldSucceed(AttendanceSoapDataTest.java:79)
+
+com.example.project.model.AttendanceSoapDataTest.testGetDirection_ShouldSucceed -- Time elapsed: 0.004 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:55)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:40)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:34)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:325)
+	at com.example.project.model.AttendanceSoapDataTest.testGetDirection_ShouldSucceed(AttendanceSoapDataTest.java:101)
+
+com.example.project.model.AttendanceSoapDataTest.testGetUserId_ShouldSucceed -- Time elapsed: 0.007 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: expected: not <null>
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:159)
+	at org.junit.jupiter.api.AssertionFailureBuilder.buildAndThrow(AssertionFailureBuilder.java:139)
+	at org.junit.jupiter.api.AssertNotNull.failNull(AssertNotNull.java:55)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:40)
+	at org.junit.jupiter.api.AssertNotNull.assertNotNull(AssertNotNull.java:34)
+	at org.junit.jupiter.api.Assertions.assertNotNull(Assertions.java:325)
+	at com.example.project.model.AttendanceSoapDataTest.testGetUserId_ShouldSucceed(AttendanceSoapDataTest.java:35)
+

@@ -78,8 +78,8 @@ public class SoapParser {
                     }
                 }
             }
-        } catch (Exception e) {
-            e.printStackTrace();
+        } catch (Exception e) { // TODO: Consider catching specific exception types
+            e.printStackTrace(); // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J) // TODO: Consider using proper logging (e.g., java.util.logging or SLF4J)
         }
 
         // 🌟 Fallback: return empty string, never null
@@ -125,7 +125,7 @@ public class SoapParser {
 
         List<AttendanceSoapData> list = new ArrayList<>();
 
-        org.w3c.dom.Document doc = DocumentBuilderFactory.newInstance()
+        org.w3c.dom.Document doc = DocumentBuilderFactory.newInstance() // Migration: Deprecated Class.newInstance() - Source: Java 24 → Target: Java 25
                 .newDocumentBuilder()
                 .parse(new ByteArrayInputStream(xml.getBytes()));
 
